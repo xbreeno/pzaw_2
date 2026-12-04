@@ -22,7 +22,7 @@ function CharacterForm(){
       console.log("sukces")
     }
 
-    if(rasa != "brak"){
+    if(rasa !== "brak"){
       console.log("sukces");
     }
 
