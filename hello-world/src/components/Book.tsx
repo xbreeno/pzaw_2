@@ -1,15 +1,112 @@
-import type { Book as BookTypes } from "../interfaces";
+{!nameErr ? (
+                  <>
+                    <div className="mb-3">
+                      <label className="form-label">
+                        Imię i nazwisko
+                      </label>
+                      <input
+                        type="text"
+                        className="form-control"
+                        placeholder="Jan Kowalski"
+                        value={name}
+                        onChange={(e) => setName(e.target.value)}
+                      />
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="mb-3">
+                      <label className="form-label">
+                        Imię i nazwisko
+                      </label>
+                      <input
+                        type="text"
+                        className="form-control is-invalid"
+                        placeholder="Jan Kowalski"
+                        value={name}
+                        onChange={(e) => setName(e.target.value)}
+                      />
+                    </div>
+                    <div className="invalid-feedback">
+                      Podaj poprawne imię i nazwisko.
+                    </div>
+                  </>
+                  )}
 
-export function Book({ plakat, tytul, rok, strony }: BookTypes) {
-  return (
-    <div className="card h-100" style={{ width: "14rem" }}>
-      <img src={plakat} className="card-img-top mt-4" alt={tytul} style={{ height: "250px", objectFit: "contain"}} />
-      <div className="card-body d-flex flex-column">
-        <h5 className="card-title fs-6">{tytul}</h5>
-        <p className="card-text mb-1 text-muted">{rok}</p>
-        <p className="card-text mb-2">Strony: {strony}</p>
-        {rok < 2000 && <span className="badge bg-secondary mt-auto">Klasyka</span>}
-      </div>
-    </div>
-  );
-}
+                  {!emailErr ? (
+                  <>
+                    <label className="form-label">
+                      Adres e-mail
+                    </label>
+                    <input
+                      type="text"
+                      className="form-control is-invalid"
+                      placeholder="kowalski@example.com"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                    />
+                  </>
+                ) : (
+                  <>
+                    <label className="form-label">
+                      Adres e-mail
+                    </label>
+                    <input
+                      type="text"
+                      className="form-control is-invalid"
+                      placeholder="kowalski@example.com"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                    />
+                  
+                    <div className="invalid-feedback">
+                      Podaj poprawny adres e-mail.
+                    </div>
+                  </>
+                  )}
+                  
+                
+                  
+                  {!pnumberErr ? (
+                  <>
+                    <label className="form-label">
+                      Numer telefonu
+                    </label>
+                    <input
+                      type="text"
+                      className="form-control is-invalid"
+                      placeholder="502827283"
+                      value={pnumber}
+                      onChange={(e) => setPnumber(e.target.value)}
+                    />
+                  </>
+                ) : (
+                  <>
+                    <label className="form-label">
+                      Numer telefonu
+                    </label>
+                    <input
+                      type="text"
+                      className="form-control is-invalid"
+                      placeholder="502827283"
+                      value={pnumber}
+                      onChange={(e) => setPnumber(e.target.value)}
+                    />
+                    <div className="invalid-feedback">
+                      Podaj poprawny numer telefonu.
+                    </div>
+                  </>
+                  )}
+                  
+                  
+
+                  {!ticketErr ? (
+                    <>
+                      <label className="form-label">
+                        Rodzaj biletu
+                      </label>
+                      <select
+                        id="bilet"
+                        className="form-control"
+                        value={ticket}
+                        onCh
