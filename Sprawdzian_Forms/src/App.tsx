@@ -208,7 +208,7 @@ function App() {
                     </label>
                     <input
                       type="text"
-                      className="form-control is-invalid"
+                      className="form-control"
                       placeholder="kowalski@example.com"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
@@ -247,7 +247,7 @@ function App() {
                     </label>
                     <input
                       type="text"
-                      className="form-control is-invalid"
+                      className="form-control"
                       placeholder="502827283"
                       value={pnumber}
                       onChange={(e) => setPnumber(e.target.value)}
